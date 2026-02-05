@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "config": {
+    "bundle": {
+      "name": "dab_project",
+      "target": "dev",
+      "mode": "development",
+      "git": {
+        "bundle_root_path": "."
+      }
+    },
+    "workspace": {
+      "file_path": "/Workspace/Users/shevganr@gmail.com/Eclerx_assetbundles_Final/.bundle/dab_project/dev/files"
+    },
+    "resources": {
+      "jobs": {
+        "sample_job": {
+          "id": "231355561778533",
+          "relative_path": "resources/sample_job.job.yml"
+        }
+      },
+      "pipelines": {
+        "dab_project_etl": {
+          "id": "a09b6a5a-a969-4831-a486-690be9169a3b",
+          "relative_path": "resources/dab_project_etl.pipeline.yml"
+        }
+      }
+    },
+    "presets": {
+      "source_linked_deployment": false
+    }
+  },
+  "extra": {}
+}
